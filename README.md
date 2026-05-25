@@ -4,7 +4,7 @@ A place to learn GitHub with Claude.
 
 ## What this repo is for
 
-This repo is for practising the GitHub workflow — branching, commiting, and pull requets.
+This repo is for practising the GitHub workflow — branching, committing, and pull requests.
 
 ## Getting started
 
